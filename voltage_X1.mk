@@ -10,11 +10,11 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device makefile.
 $(call inherit-product, device/advan/X1/device.mk)
 
-# Inherit some common LumineDroid stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
-LUMINE_MAINTAINER := Luigiee
+# Inherit some common voltage stuff.
+$(call inherit-product, vendor/voltage/config/common_full_phone.mk)
+VOLTAGE_MAINTAINER := NKrI
 
-PRODUCT_NAME := lineage_X1
+PRODUCT_NAME := voltage_X1
 PRODUCT_DEVICE := X1
 PRODUCT_MANUFACTURER := ADVAN
 PRODUCT_BRAND := ADVAN
